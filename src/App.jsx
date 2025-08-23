@@ -5,6 +5,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Product from './components/Product'
 import ProductDetails from './components/ProductDetails';
 import UpdateProduct from './components/UpdateProduct';
+import ProductTable from './components/ProductTable';
 
 
 function App() {
@@ -17,6 +18,7 @@ function App() {
         <Route path="/products" element={<Product />} />
         <Route path="/product/:id" element={<ProductDetails />} />
         <Route path="/product/:id/update" element={<UpdateProduct />} />
+        <Route path="/product/table" element={<ProductTable />} />
       </Routes>
     </Router>
   )
